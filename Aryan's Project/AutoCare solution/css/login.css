@@ -1,0 +1,102 @@
+/* General Page Layout */
+body {
+  background-color: #f8f9fa;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Auth Card */
+.auth-card {
+  width: 90%;
+  max-width: 850px;
+  background-color: white;
+  border-radius: 20px;
+}
+
+/* Left Side */
+.auth-image {
+  background: linear-gradient(135deg, #ff0800, #b30000);
+  color: white;
+  text-align: center;
+  flex: 1;
+}
+
+/* Right Side */
+.auth-form {
+  flex: 1;
+  background-color: #fff;
+}
+
+/* Nav Pills */
+.nav-pills .nav-link {
+  color: #ff0800;
+  border-radius: 30px;
+  padding: 8px 25px;
+  border: 1px solid transparent;
+  transition: 0.3s;
+}
+
+.nav-pills .nav-link:hover {
+  border-color: #ff0800;
+  color: #b30000;
+}
+
+.nav-pills .nav-link.active {
+  background-color: #ff0800;
+  color: white;
+  box-shadow: 0 0 10px rgba(255, 8, 0, 0.3);
+}
+
+/* Back Button */
+.back-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background-color: #ff0800;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 50%;
+  font-size: 20px;
+  transition: 0.3s;
+  z-index: 10;
+}
+
+.back-btn:hover {
+  background-color: #b30000;
+  transform: scale(1.1);
+}
+
+/* Form Fields */
+.form-control {
+  border-radius: 10px;
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.form-control:focus {
+  border-color: #ff0800;
+  box-shadow: 0 0 5px rgba(255, 8, 0, 0.3);
+}
+
+/* Buttons */
+.btn {
+  border-radius: 25px;
+  font-weight: 500;
+  font-size: 16px;
+  transition: 0.3s;
+  background-color: #ff0800;
+  border: none;
+  color: white;
+}
+
+.btn:hover {
+  background-color: #b30000;
+  transform: scale(1.02);
+}
+
+/* Headings */
+h3 {
+  color: #ff0800;
+  font-weight: 600;
+}
